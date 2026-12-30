@@ -1,5 +1,5 @@
 window.GALLERY_DATA = {
-  "generated_at": "2026-12-30T18:08:37+00:00",
+  "generated_at": "2026-12-30T18:20:03+00:00",
   "app_count": 4,
   "screenshot_count": 17,
   "skipped_no_screenshots": [
@@ -9,9 +9,9 @@ window.GALLERY_DATA = {
     {
       "id": "stepans_soundchanger",
       "folder": "stepans_soundchanger",
-      "title": "AudioFlip",
-      "description_en": "AudioFlip is a lightweight Windows system tray utility for quickly cycling through selected audio playback devices while ignoring all other Windows endpoints. Configured devices keep their saved cycle order across unplug/re-plug events. It runs portably via either the bundled...",
-      "description_cs": "AudioFlip je lehká aplikace v oznamovací oblasti (system tray) pro Windows, která umožňuje rychle cyklovat mezi vybranými přehrávacími zařízeními a ostatní zařízení ve Windows ignorovat. Nastavená zařízení si zachovávají uložené pořadí i po odpojení a znovupřipojení. Aplikace...",
+      "title": "Stepan's Audio Flip",
+      "description_en": "Stepan's Audio Flip is a lightweight Windows system tray utility for quickly cycling through selected audio playback devices while ignoring all other Windows endpoints. Configured devices keep their saved cycle order across unplug/re-plug events. It runs portably via either...",
+      "description_cs": "Stepan's Audio Flip je lehká aplikace v oznamovací oblasti (system tray) pro Windows, která umožňuje rychle cyklovat mezi vybranými přehrávacími zařízeními a ostatní zařízení ve Windows ignorovat. Nastavená zařízení si zachovávají uložené pořadí i po odpojení a...",
       "source_dir": "store/screenshots",
       "screenshots": [
         {
@@ -21,7 +21,7 @@ window.GALLERY_DATA = {
           "caption_cs": "Devices (EN)",
           "width": 1920,
           "height": 1080,
-          "size_kb": 213
+          "size_kb": 215
         },
         {
           "filename": "02_shortcuts_en.png",
@@ -30,7 +30,7 @@ window.GALLERY_DATA = {
           "caption_cs": "Shortcuts (EN)",
           "width": 1920,
           "height": 1080,
-          "size_kb": 227
+          "size_kb": 230
         },
         {
           "filename": "03_osd_toast_en.png",
@@ -39,7 +39,7 @@ window.GALLERY_DATA = {
           "caption_cs": "OSD Toast (EN)",
           "width": 1920,
           "height": 1080,
-          "size_kb": 234
+          "size_kb": 237
         },
         {
           "filename": "04_devices_cs.png",
@@ -48,7 +48,53 @@ window.GALLERY_DATA = {
           "caption_cs": "Devices (CS)",
           "width": 1920,
           "height": 1080,
-          "size_kb": 218
+          "size_kb": 220
+        }
+      ]
+    },
+    {
+      "id": "stepankotoucswinmigrator",
+      "folder": "StepanKotoucsWinMigrator",
+      "title": "Stepan's Migrator, Backuper and Debloater",
+      "description_en": "Portable Windows 11 backup, migration, and optimization suite. Migrates Winget apps, AppData/Registry configs, Brave profiles, StartAllBack & Windows Look settings, scheduled tasks, reversible Gaming FPS & AI-Off tweaks, and includes Pre-Format & Post-Reboot verification.",
+      "description_cs": "Přenosný nástroj pro zálohu, migraci a optimalizaci Windows 11. Přenáší aplikace přes Winget, konfigurace AppData/registrů, profily Brave, vzhled Windows a StartAllBack, plánované úlohy, vratné herní FPS a AI-Off úpravy i kontroly před formátováním a po restartu.",
+      "source_dir": "screenshots",
+      "screenshots": [
+        {
+          "filename": "01_apps_and_winget.png",
+          "path": "assets/stepankotoucswinmigrator/01_apps_and_winget.png",
+          "caption_en": "One-Click App Migration & Winget",
+          "caption_cs": "Migrace aplikací na jedno kliknutí a Winget",
+          "width": 1920,
+          "height": 1080,
+          "size_kb": 411
+        },
+        {
+          "filename": "02_windows_look_and_startallback.png",
+          "path": "assets/stepankotoucswinmigrator/02_windows_look_and_startallback.png",
+          "caption_en": "Windows Look, StartAllBack & System Setup",
+          "caption_cs": "Vzhled Windows, StartAllBack a nastavení systému",
+          "width": 1920,
+          "height": 1080,
+          "size_kb": 561
+        },
+        {
+          "filename": "03_debloat_fps_and_updates.png",
+          "path": "assets/stepankotoucswinmigrator/03_debloat_fps_and_updates.png",
+          "caption_en": "Debloat, Reversible Gaming FPS & Updates",
+          "caption_cs": "Debloat, vratné herní FPS úpravy a aktualizace",
+          "width": 1920,
+          "height": 1080,
+          "size_kb": 610
+        },
+        {
+          "filename": "04_manual_backup_guide.png",
+          "path": "assets/stepankotoucswinmigrator/04_manual_backup_guide.png",
+          "caption_en": "Smart Manual Backup Guide & Web Discovery",
+          "caption_cs": "Chytrý průvodce ruční zálohou a vyhledáváním",
+          "width": 1920,
+          "height": 1080,
+          "size_kb": 542
         }
       ]
     },
@@ -150,52 +196,6 @@ window.GALLERY_DATA = {
           "width": 1920,
           "height": 1080,
           "size_kb": 328
-        }
-      ]
-    },
-    {
-      "id": "stepankotoucswinmigrator",
-      "folder": "StepanKotoucsWinMigrator",
-      "title": "Win11 Migrator, Backup & Debloat v10",
-      "description_en": "Portable Windows 11 backup, migration, and optimization suite. Migrates Winget apps, AppData/Registry configs, Brave profiles, StartAllBack & Windows Look settings, scheduled tasks, reversible Gaming FPS & AI-Off tweaks, and includes Pre-Format & Post-Reboot verification.",
-      "description_cs": "Přenosný nástroj pro zálohu, migraci a optimalizaci Windows 11. Přenáší aplikace přes Winget, konfigurace AppData/registrů, profily Brave, vzhled Windows a StartAllBack, plánované úlohy, vratné herní FPS a AI-Off úpravy i kontroly před formátováním a po restartu.",
-      "source_dir": "screenshots",
-      "screenshots": [
-        {
-          "filename": "01_apps_and_winget.png",
-          "path": "assets/stepankotoucswinmigrator/01_apps_and_winget.png",
-          "caption_en": "One-Click App Migration & Winget",
-          "caption_cs": "Migrace aplikací na jedno kliknutí a Winget",
-          "width": 1920,
-          "height": 1080,
-          "size_kb": 415
-        },
-        {
-          "filename": "02_windows_look_and_startallback.png",
-          "path": "assets/stepankotoucswinmigrator/02_windows_look_and_startallback.png",
-          "caption_en": "Windows Look, StartAllBack & System Setup",
-          "caption_cs": "Vzhled Windows, StartAllBack a nastavení systému",
-          "width": 1920,
-          "height": 1080,
-          "size_kb": 564
-        },
-        {
-          "filename": "03_debloat_fps_and_updates.png",
-          "path": "assets/stepankotoucswinmigrator/03_debloat_fps_and_updates.png",
-          "caption_en": "Debloat, Reversible Gaming FPS & Updates",
-          "caption_cs": "Debloat, vratné herní FPS úpravy a aktualizace",
-          "width": 1920,
-          "height": 1080,
-          "size_kb": 613
-        },
-        {
-          "filename": "04_manual_backup_guide.png",
-          "path": "assets/stepankotoucswinmigrator/04_manual_backup_guide.png",
-          "caption_en": "Smart Manual Backup Guide & Web Discovery",
-          "caption_cs": "Chytrý průvodce ruční zálohou a vyhledáváním",
-          "width": 1920,
-          "height": 1080,
-          "size_kb": 545
         }
       ]
     }
