@@ -1,6 +1,6 @@
 # Stepan's Apps Gallery
 
-Static, bilingual (**EN / CS**) screenshot showcase for Stepan's Windows desktop applications (Microsoft Store screenshots only — no application source code or secrets).
+Showcase for Štěpán Kotouč's ([Gondaria.com](https://gondaria.com)) Windows desktop apps — static, bilingual (**EN / CS**) screenshot gallery (screenshots only, no application source code or secrets). For more info: tralalol@protonmail.com
 
 - **Live Gallery (Cloudflare Pages):** https://stepans-apps-gallery.pages.dev/
 - **Source / Backup (GitHub):** https://github.com/Gondaron/stepans-apps-gallery
