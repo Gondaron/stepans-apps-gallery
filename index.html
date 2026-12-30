@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <title>Stepan's Apps Gallery</title>
+  <style>
+    :root {
+      --bg: #0f1117;
+      --bg-soft: #141821;
+      --card: #161a23;
+      --card-hover: #1c2230;
+      --border: #262e3f;
+      --border-strong: #384660;
+      --text: #eef1f7;
+      --muted: #9aa6be;
+      --accent: #14b8a6;
+      --accent-soft: rgba(20, 184, 166, 0.14);
+      --blue: #3b82f6;
+      --blue-soft: rgba(59, 130, 246, 0.15);
+      --shadow: 0 18px 45px rgba(0, 0, 0, 0.45);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Inter, system-ui, -apple-system, sans-serif;
+      background:
+        radial-gradient(900px 420px at 88% -8%, rgba(20, 184, 166, 0.13), transparent 70%),
+        radial-gradient(760px 380px at -8% 12%, rgba(59, 130, 246, 0.12), transparent 68%),
+        var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(14px);
+      background: rgba(15, 17, 23, 0.86);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      max-width: 1380px;
+      margin: 0 auto;
+      padding: 16px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-size: 1.45rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-dot {
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent), var(--blue));
+      box-shadow: 0 0 14px rgba(20, 184, 166, 0.7);
+      flex-shrink: 0;
+    }
+
+    .brand p {
+      margin: 4px 0 0;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .search-input {
+      width: 240px;
+      padding: 8px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg-soft);
+      color: var(--text);
+      font-size: 0.9rem;
+      outline: none;
+      transition: border-color 0.15s;
+    }
+    .search-input:focus { border-color: var(--blue); }
+
+    .lang-toggle {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      background: var(--bg-soft);
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      padding: 7px 13px;
+      font-weight: 600;
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: background 0.15s, color 0.15s;
+    }
+    .lang-btn.active {
+      background: linear-gradient(135deg, var(--blue), #2563eb);
+      color: #fff;
+    }
+
+    .stats-bar {
+      max-width: 1380px;
+      margin: 0 auto;
+      padding: 18px 24px 0;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      color: var(--muted);
+      font-size: 0.86rem;
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .chip {
+      padding: 5px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg-soft);
+      color: #cbd5e1;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .chip:hover { border-color: var(--accent); background: var(--accent-soft); }
+
+    .main {
+      max-width: 1380px;
+      margin: 0 auto;
+      padding: 18px 24px 64px;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+
+    .app-section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+      box-shadow: var(--shadow);
+    }
+
+    .app-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .app-title {
+      margin: 0;
+      font-size: 1.32rem;
+      font-weight: 700;
+      color: #f8fafc;
+    }
+
+    .app-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .badge {
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      background: var(--bg-soft);
+      color: var(--muted);
+    }
+    .badge.teal {
+      border-color: rgba(20, 184, 166, 0.45);
+      background: var(--accent-soft);
+      color: #5eead4;
+    }
+
+    .app-desc {
+      margin: 8px 0 0;
+      color: var(--muted);
+      font-size: 0.94rem;
+      line-height: 1.5;
+      max-width: 920px;
+    }
+
+    .shot-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 16px;
+    }
+
+    .shot-card {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+    }
+    .shot-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--border-strong);
+      box-shadow: 0 12px 26px rgba(0, 0, 0, 0.35);
+    }
+
+    .shot-thumb-btn {
+      border: none;
+      padding: 0;
+      margin: 0;
+      background: #0a0c10;
+      cursor: zoom-in;
+      display: block;
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+    }
+    .shot-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .shot-card:hover .shot-thumb-btn img { transform: scale(1.03); }
+
+    .shot-footer {
+      padding: 10px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .shot-caption {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: #e2e8f0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .shot-dims {
+      font-size: 0.76rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .dl-btn {
+      flex-shrink: 0;
+      padding: 5px 10px;
+      border-radius: 6px;
+      border: 1px solid var(--border-strong);
+      background: #1f2736;
+      color: #dbeafe;
+      font-size: 0.78rem;
+      font-weight: 600;
+      transition: background 0.15s, border-color 0.15s;
+    }
+    .dl-btn:hover {
+      background: var(--blue);
+      border-color: var(--blue);
+      color: #fff;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 64px 20px;
+      color: var(--muted);
+      border: 1px dashed var(--border);
+      border-radius: 12px;
+    }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(5, 7, 11, 0.94);
+      backdrop-filter: blur(8px);
+      display: none;
+      flex-direction: column;
+      padding: 18px 22px;
+    }
+    .lightbox.open { display: flex; }
+
+    .lb-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    .lb-title {
+      font-size: 1rem;
+      font-weight: 700;
+      color: #f8fafc;
+    }
+    .lb-sub {
+      font-size: 0.84rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+    .lb-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .lb-btn {
+      border: 1px solid var(--border-strong);
+      background: #1b2230;
+      color: var(--text);
+      border-radius: 8px;
+      padding: 7px 12px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lb-btn:hover { background: #283347; }
+    .lb-btn.primary {
+      background: var(--blue);
+      border-color: var(--blue);
+      color: #fff;
+    }
+
+    .lb-stage {
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      gap: 12px;
+    }
+    .lb-stage img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+      border-radius: 10px;
+      border: 1px solid var(--border-strong);
+      box-shadow: var(--shadow);
+    }
+    .lb-nav {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1px solid var(--border-strong);
+      background: rgba(20, 24, 33, 0.82);
+      color: #fff;
+      font-size: 1.4rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .lb-nav:hover { background: rgba(59, 130, 246, 0.85); }
+    .lb-prev { left: 10px; }
+    .lb-next { right: 10px; }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.8rem;
+      padding: 0 24px 32px;
+    }
+
+    @media (max-width: 680px) {
+      .header-inner { padding: 12px 16px; }
+      .main { padding: 14px 16px 48px; }
+      .stats-bar { padding: 14px 16px 0; }
+      .search-input { width: 100%; }
+      .app-section { padding: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <div class="brand">
+        <h1><span class="brand-dot"></span><span id="ui-title">Stepan's Apps Gallery</span></h1>
+        <p id="ui-subtitle">Microsoft Store screenshot showcase for Stepan's Windows desktop apps</p>
+      </div>
+      <div class="controls">
+        <input id="search-input" class="search-input" type="search" placeholder="Search apps or screenshots..." />
+        <div class="lang-toggle" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="cs">CS</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="stats-bar">
+    <div id="stats-text"></div>
+    <div id="jump-chips" class="chips"></div>
+  </div>
+
+  <main id="gallery-main" class="main"></main>
+  <footer id="gallery-footer"></footer>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot preview">
+    <div class="lb-top">
+      <div>
+        <div id="lb-title" class="lb-title"></div>
+        <div id="lb-sub" class="lb-sub"></div>
+      </div>
+      <div class="lb-actions">
+        <a id="lb-download" class="lb-btn primary" download>Download</a>
+        <button id="lb-close" type="button" class="lb-btn">Close</button>
+      </div>
+    </div>
+    <div class="lb-stage">
+      <button id="lb-prev" type="button" class="lb-nav lb-prev" aria-label="Previous">&#8249;</button>
+      <img id="lb-img" alt="" />
+      <button id="lb-next" type="button" class="lb-nav lb-next" aria-label="Next">&#8250;</button>
+    </div>
+  </div>
+
+  <script src="data/gallery-data.js"></script>
+  <script>
+    const I18N = {
+      en: {
+        title: "Stepan's Apps Gallery",
+        subtitle: "Microsoft Store screenshot showcase for Stepan's Windows desktop apps",
+        searchPlaceholder: "Search apps or screenshots...",
+        stats: (apps, shots, updated) => `${apps} apps · ${shots} screenshots · Updated ${updated}`,
+        shotsCount: (n) => `${n} screenshot${n === 1 ? "" : "s"}`,
+        download: "Download",
+        close: "Close",
+        empty: "No matching apps or screenshots found.",
+        footer: "Unlisted static gallery · Screenshots only (no source code)",
+      },
+      cs: {
+        title: "Galerie aplikací Štěpána",
+        subtitle: "Přehled screenshotů pro Microsoft Store ze všech desktopových aplikací",
+        searchPlaceholder: "Hledat aplikace nebo screenshoty...",
+        stats: (apps, shots, updated) => `${apps} aplikací · ${shots} screenshotů · Aktualizováno ${updated}`,
+        shotsCount: (n) => `${n} ${n === 1 ? "snímek" : (n >= 2 && n <= 4 ? "snímky" : "snímků")}`,
+        download: "Stáhnout",
+        close: "Zavřít",
+        empty: "Nebyly nalezeny žádné odpovídající aplikace ani screenshoty.",
+        footer: "Neveřejně indexovaná statická galerie · Pouze screenshoty (bez zdrojových kódů)",
+      },
+    };
+
+    let lang = localStorage.getItem("gallery_lang") === "cs" ? "cs" : "en";
+    let galleryData = window.GALLERY_DATA || null;
+    let lbShots = [];
+    let lbIndex = 0;
+
+    function fmtDate(iso) {
+      if (!iso) return "-";
+      const d = new Date(iso);
+      if (Number.isNaN(d.getTime())) return iso;
+      return d.toLocaleDateString(lang === "cs" ? "cs-CZ" : "en-US", {
+        year: "numeric",
+        month: "short",
+        day: "numeric",
+      });
+    }
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function render() {
+      const t = I18N[lang];
+      document.documentElement.lang = lang;
+      document.title = t.title;
+      document.getElementById("ui-title").textContent = t.title;
+      document.getElementById("ui-subtitle").textContent = t.subtitle;
+      document.getElementById("search-input").placeholder = t.searchPlaceholder;
+      document.getElementById("lb-close").textContent = t.close;
+      document.getElementById("lb-download").textContent = t.download;
+      document.getElementById("gallery-footer").textContent = t.footer;
+
+      document.querySelectorAll(".lang-btn").forEach((btn) => {
+        btn.classList.toggle("active", btn.dataset.lang === lang);
+      });
+
+      if (!galleryData || !Array.isArray(galleryData.apps)) return;
+
+      const query = document.getElementById("search-input").value.trim().toLowerCase();
+      document.getElementById("stats-text").textContent = t.stats(
+        galleryData.app_count || galleryData.apps.length,
+        galleryData.screenshot_count || 0,
+        fmtDate(galleryData.generated_at)
+      );
+
+      const chipsEl = document.getElementById("jump-chips");
+      chipsEl.innerHTML = galleryData.apps
+        .map((a) => `<a class="chip" href="#app-${escapeHtml(a.id)}">${escapeHtml(a.title)}</a>`)
+        .join("");
+
+      const filtered = galleryData.apps
+        .map((app) => {
+          const desc = lang === "cs" ? (app.description_cs || app.description_en) : (app.description_en || app.description_cs);
+          const appMatches =
+            !query ||
+            app.title.toLowerCase().includes(query) ||
+            app.folder.toLowerCase().includes(query) ||
+            (desc || "").toLowerCase().includes(query);
+          const shots = (app.screenshots || []).filter((s) => {
+            if (appMatches) return true;
+            const cap = lang === "cs" ? (s.caption_cs || s.caption_en) : (s.caption_en || s.caption_cs);
+            return cap.toLowerCase().includes(query) || s.filename.toLowerCase().includes(query);
+          });
+          return shots.length ? { ...app, _desc: desc, _shots: shots } : null;
+        })
+        .filter(Boolean);
+
+      const mainEl = document.getElementById("gallery-main");
+      if (!filtered.length) {
+        mainEl.innerHTML = `<div class="empty-state">${escapeHtml(t.empty)}</div>`;
+        return;
+      }
+
+      mainEl.innerHTML = filtered
+        .map((app) => {
+          const cards = app._shots
+            .map((shot, idx) => {
+              const cap = lang === "cs" ? (shot.caption_cs || shot.caption_en) : (shot.caption_en || shot.caption_cs);
+              const dims = shot.width && shot.height ? `${shot.width}×${shot.height}` : `${shot.size_kb} KB`;
+              return `
+                <article class="shot-card">
+                  <button type="button" class="shot-thumb-btn" data-app="${escapeHtml(app.id)}" data-idx="${idx}" aria-label="${escapeHtml(cap)}">
+                    <img src="${escapeHtml(shot.path)}" alt="${escapeHtml(cap)}" loading="lazy" />
+                  </button>
+                  <div class="shot-footer">
+                    <div style="min-width:0">
+                      <div class="shot-caption" title="${escapeHtml(cap)}">${escapeHtml(cap)}</div>
+                      <div class="shot-dims">${escapeHtml(dims)} · ${shot.size_kb} KB</div>
+                    </div>
+                    <a class="dl-btn" href="${escapeHtml(shot.path)}" download="${escapeHtml(shot.filename)}">${escapeHtml(t.download)}</a>
+                  </div>
+                </article>`;
+            })
+            .join("");
+
+          return `
+            <section class="app-section" id="app-${escapeHtml(app.id)}">
+              <div class="app-header">
+                <div>
+                  <h2 class="app-title">${escapeHtml(app.title)}</h2>
+                  <p class="app-desc">${escapeHtml(app._desc)}</p>
+                </div>
+                <div class="app-meta">
+                  <span class="badge">${escapeHtml(app.folder)}</span>
+                  <span class="badge teal">${escapeHtml(t.shotsCount(app._shots.length))}</span>
+                </div>
+              </div>
+              <div class="shot-grid">${cards}</div>
+            </section>`;
+        })
+        .join("");
+
+      mainEl.querySelectorAll(".shot-thumb-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const appObj = filtered.find((a) => a.id === btn.dataset.app);
+          if (!appObj) return;
+          lbShots = appObj._shots.map((s) => ({ ...s, appTitle: appObj.title }));
+          lbIndex = Number(btn.dataset.idx) || 0;
+          openLightbox();
+        });
+      });
+    }
+
+    function openLightbox() {
+      if (!lbShots.length) return;
+      const shot = lbShots[lbIndex];
+      const cap = lang === "cs" ? (shot.caption_cs || shot.caption_en) : (shot.caption_en || shot.caption_cs);
+      const dims = shot.width && shot.height ? `${shot.width}×${shot.height}` : `${shot.size_kb} KB`;
+      document.getElementById("lb-img").src = shot.path;
+      document.getElementById("lb-img").alt = cap;
+      document.getElementById("lb-title").textContent = `${shot.appTitle} — ${cap}`;
+      document.getElementById("lb-sub").textContent = `${lbIndex + 1} / ${lbShots.length} · ${dims} · ${shot.filename}`;
+      const dl = document.getElementById("lb-download");
+      dl.href = shot.path;
+      dl.setAttribute("download", shot.filename);
+      document.getElementById("lightbox").classList.add("open");
+    }
+
+    function closeLightbox() {
+      document.getElementById("lightbox").classList.remove("open");
+    }
+
+    function stepLightbox(delta) {
+      if (!lbShots.length) return;
+      lbIndex = (lbIndex + delta + lbShots.length) % lbShots.length;
+      openLightbox();
+    }
+
+    document.querySelectorAll(".lang-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        lang = btn.dataset.lang === "cs" ? "cs" : "en";
+        localStorage.setItem("gallery_lang", lang);
+        render();
+        if (document.getElementById("lightbox").classList.contains("open")) {
+          openLightbox();
+        }
+      });
+    });
+
+    document.getElementById("search-input").addEventListener("input", render);
+    document.getElementById("lb-close").addEventListener("click", closeLightbox);
+    document.getElementById("lb-prev").addEventListener("click", () => stepLightbox(-1));
+    document.getElementById("lb-next").addEventListener("click", () => stepLightbox(1));
+    document.getElementById("lightbox").addEventListener("click", (e) => {
+      if (e.target.id === "lightbox") closeLightbox();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (!document.getElementById("lightbox").classList.contains("open")) return;
+      if (e.key === "Escape") closeLightbox();
+      if (e.key === "ArrowLeft") stepLightbox(-1);
+      if (e.key === "ArrowRight") stepLightbox(1);
+    });
+
+    async function init() {
+      if (!galleryData) {
+        try {
+          const resp = await fetch("data/apps.json");
+          galleryData = await resp.json();
+        } catch (err) {
+          document.getElementById("gallery-main").innerHTML = `<div class="empty-state">Failed to load gallery data.</div>`;
+          return;
+        }
+      }
+      render();
+    }
+
+    init();
+  </script>
+</body>
+</html>
