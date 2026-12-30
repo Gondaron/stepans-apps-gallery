@@ -174,9 +174,14 @@ def extract_md_info(path: Path) -> tuple[str, str]:
             desc = cleaned
             break
 
-    if len(desc) > 280:
-        cut = desc[:277].rsplit(" ", 1)[0]
-        desc = f"{cut}..."
+    if len(desc) > 440:
+        head = desc[:440]
+        sent_end = max(head.rfind(". "), head.rfind("! "), head.rfind("? "))
+        if sent_end >= 120:
+            desc = head[: sent_end + 1].strip()
+        else:
+            cut = desc[:437].rsplit(" ", 1)[0]
+            desc = f"{cut}..."
     return title, desc
 
 

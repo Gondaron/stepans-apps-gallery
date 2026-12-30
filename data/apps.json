@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T18:20:03+00:00",
+  "generated_at": "2026-12-30T19:24:51+00:00",
   "app_count": 4,
   "screenshot_count": 17,
   "skipped_no_screenshots": [
@@ -10,15 +10,15 @@
       "id": "stepans_soundchanger",
       "folder": "stepans_soundchanger",
       "title": "Stepan's Audio Flip",
-      "description_en": "Stepan's Audio Flip is a lightweight Windows system tray utility for quickly cycling through selected audio playback devices while ignoring all other Windows endpoints. Configured devices keep their saved cycle order across unplug/re-plug events. It runs portably via either...",
-      "description_cs": "Stepan's Audio Flip je lehká aplikace v oznamovací oblasti (system tray) pro Windows, která umožňuje rychle cyklovat mezi vybranými přehrávacími zařízeními a ostatní zařízení ve Windows ignorovat. Nastavená zařízení si zachovávají uložené pořadí i po odpojení a...",
+      "description_en": "Lightweight Windows system tray utility for instantly cycling between your chosen audio playback devices (speakers, headphones, TV, DAC) using a global hotkey or optional mouse shortcut. Keeps your exact device order across unplug/re-plug, ignores unused Windows outputs, syncs Default Communications (Discord/Teams), and adds a non-focus-stealing OSD banner, optional chime, Dark/Light themes, and EN/CS UI.",
+      "description_cs": "Lehká aplikace do oznamovací oblasti Windows pro okamžité přepínání vybraných zvukových výstupů (reproduktory, sluchátka, TV, DAC) globální klávesovou zkratkou nebo zkratkou myši. Zachovává přesné pořadí i po odpojení/připojení, ignoruje nepoužívané výstupy, přepíná i komunikační zařízení (Discord/Teams) a nabízí nenápadný OSD banner, testovací tón, tmavý/světlý motiv a rozhraní EN/CS.",
       "source_dir": "store/screenshots",
       "screenshots": [
         {
           "filename": "01_devices_en.png",
           "path": "assets/stepans_soundchanger/01_devices_en.png",
-          "caption_en": "Devices (EN)",
-          "caption_cs": "Devices (EN)",
+          "caption_en": "Audio Devices & Persistent Cycle Order (EN)",
+          "caption_cs": "Zvuková zařízení a pořadí cyklování (EN)",
           "width": 1920,
           "height": 1080,
           "size_kb": 215
@@ -26,8 +26,8 @@
         {
           "filename": "02_shortcuts_en.png",
           "path": "assets/stepans_soundchanger/02_shortcuts_en.png",
-          "caption_en": "Shortcuts (EN)",
-          "caption_cs": "Shortcuts (EN)",
+          "caption_en": "Global Hotkey, Mouse Shortcut & Test Mode",
+          "caption_cs": "Klávesová zkratka, zkratka myši a testovací mód",
           "width": 1920,
           "height": 1080,
           "size_kb": 230
@@ -35,8 +35,8 @@
         {
           "filename": "03_osd_toast_en.png",
           "path": "assets/stepans_soundchanger/03_osd_toast_en.png",
-          "caption_en": "OSD Toast (EN)",
-          "caption_cs": "OSD Toast (EN)",
+          "caption_en": "Light Theme & Floating OSD Banner",
+          "caption_cs": "Světlý motiv a plovoucí OSD banner",
           "width": 1920,
           "height": 1080,
           "size_kb": 237
@@ -44,8 +44,8 @@
         {
           "filename": "04_devices_cs.png",
           "path": "assets/stepans_soundchanger/04_devices_cs.png",
-          "caption_en": "Devices (CS)",
-          "caption_cs": "Devices (CS)",
+          "caption_en": "Built-in Czech & English UI (CS)",
+          "caption_cs": "Vestavěná čeština i angličtina (CS)",
           "width": 1920,
           "height": 1080,
           "size_kb": 220
@@ -56,8 +56,8 @@
       "id": "stepankotoucswinmigrator",
       "folder": "StepanKotoucsWinMigrator",
       "title": "Stepan's Migrator, Backuper and Debloater",
-      "description_en": "Portable Windows 11 backup, migration, and optimization suite. Migrates Winget apps, AppData/Registry configs, Brave profiles, StartAllBack & Windows Look settings, scheduled tasks, reversible Gaming FPS & AI-Off tweaks, and includes Pre-Format & Post-Reboot verification.",
-      "description_cs": "Přenosný nástroj pro zálohu, migraci a optimalizaci Windows 11. Přenáší aplikace přes Winget, konfigurace AppData/registrů, profily Brave, vzhled Windows a StartAllBack, plánované úlohy, vratné herní FPS a AI-Off úpravy i kontroly před formátováním a po restartu.",
+      "description_en": "Portable Windows 11 backup, migration, and optimization suite for fast clean reinstalls. Migrates Winget apps, AppData/Registry configs, Brave bookmarks, StartAllBack (Win7 Start), taskbar pins, DPI/ICC profiles, fonts, DNS/DoH, and scheduled tasks; includes Win11Debloat/WinUtil, reversible Gaming FPS & AI-Off tweaks, update deferral, 20 GB restore points, and Pre-Format & Post-Reboot verification.",
+      "description_cs": "Přenosný nástroj pro zálohu, migraci a optimalizaci Windows 11 při čisté přeinstalaci. Přenáší aplikace přes Winget, nastavení v AppData a registrech, záložky Brave, StartAllBack (Win7 Start), připnuté ikony, DPI/ICC profily, písma, DNS/DoH i plánované úlohy; obsahuje Win11Debloat/WinUtil, vratné herní FPS a AI-Off úpravy, odklad aktualizací, 20 GB body obnovení i kontroly před formátováním a po restartu.",
       "source_dir": "screenshots",
       "screenshots": [
         {
@@ -102,15 +102,15 @@
       "id": "stepans_video_subtitler_and_dubber",
       "folder": "stepans_video_subtitler_and_dubber",
       "title": "Stepan's Video Subtitler and Dubbler",
-      "description_en": "Stepan's Video Subtitler and Dubbler is a Windows desktop application (dark mode, English default with instant Czech UI switch) for universal NVIDIA RTX-accelerated video transcription, high-quality subtitle translation, and 100% local multi-language AI dubbing (Czech...",
-      "description_cs": "Stepan's Video Subtitler and Dubbler je desktopová aplikace pro Windows (tmavý režim, výchozí anglické rozhraní s okamžitým přepnutím do češtiny) pro univerzální přepis videa na NVIDIA RTX GPU, vysoce kvalitní překlad titulků a 100% lokální vícejazyčný AI dabing (výchozí...",
+      "description_en": "Local-first Windows desktop app (NVIDIA RTX 20xx–60xx+) for automatic language detection, Whisper transcription to SRT, high-quality subtitle translation (local Qwen2.5/NLLB or online Google/Gemini), and 100% local multi-language AI dubbing across 19 languages (Czech default). Supports One-Click Full Dubbing with VHS-style audio ducking and lossless 1:1 video copy, plus One-Click Translated SRT-only mode.",
+      "description_cs": "Lokální desktopová aplikace pro Windows (NVIDIA RTX 20xx–60xx+) pro automatickou detekci jazyka, přepis videa přes Whisper do SRT, vysoce kvalitní překlad titulků (lokální Qwen2.5/NLLB nebo online Google/Gemini) a 100% lokální vícejazyčný AI dabing v 19 jazycích (výchozí čeština). Nabízí jednotlačítkový kompletní dabing s VHS duckingem a bezztrátovou 1:1 kopií obrazu i samostatný režim jen pro přeložené SRT titulky.",
       "source_dir": "docs/screenshots",
       "screenshots": [
         {
           "filename": "01_one_click_dubbing.png",
           "path": "assets/stepans_video_subtitler_and_dubber/01_one_click_dubbing.png",
-          "caption_en": "One Click Dubbing",
-          "caption_cs": "One Click Dubbing",
+          "caption_en": "One-Click Universal AI Dubbing (19 Languages)",
+          "caption_cs": "Jednotlačítkový univerzální AI dabing (19 jazyků)",
           "width": 1920,
           "height": 1080,
           "size_kb": 382
@@ -118,8 +118,8 @@
         {
           "filename": "02_translation_and_subtitles.png",
           "path": "assets/stepans_video_subtitler_and_dubber/02_translation_and_subtitles.png",
-          "caption_en": "Translation and Subtitles",
-          "caption_cs": "Translation and Subtitles",
+          "caption_en": "One-Click Translated SRT Subtitles & Whisper",
+          "caption_cs": "Jednotlačítkové přeložené SRT titulky a Whisper",
           "width": 1920,
           "height": 1080,
           "size_kb": 321
@@ -127,8 +127,8 @@
         {
           "filename": "03_voiceover_vhs_ducking.png",
           "path": "assets/stepans_video_subtitler_and_dubber/03_voiceover_vhs_ducking.png",
-          "caption_en": "Voiceover VHS Ducking",
-          "caption_cs": "Voiceover VHS Ducking",
+          "caption_en": "Local AI Voiceover & VHS-Style Audio Ducking",
+          "caption_cs": "Lokální AI voiceover a VHS ducking zvuku",
           "width": 1920,
           "height": 1080,
           "size_kb": 306
@@ -136,8 +136,8 @@
         {
           "filename": "04_gpu_model_manager.png",
           "path": "assets/stepans_video_subtitler_and_dubber/04_gpu_model_manager.png",
-          "caption_en": "GPU Model Manager",
-          "caption_cs": "GPU Model Manager",
+          "caption_en": "Future-Proof RTX GPU & Local Model Manager",
+          "caption_cs": "Správce RTX GPU a lokálních AI modelů",
           "width": 1920,
           "height": 1080,
           "size_kb": 619
@@ -148,15 +148,15 @@
       "id": "stepans_wave_tempo_joiner",
       "folder": "stepans_wave_tempo_joiner",
       "title": "Stepan's Wave Tempo Joiner",
-      "description_en": "Stepan's Wave Tempo Joiner is a Windows desktop application (with an optional headless CLI mode) designed to align and join audio segments that have different constant tempos into a single constant-BPM track.",
-      "description_cs": "Stepan's Wave Tempo Joiner je desktopová aplikace pro Windows (s volitelným režimem příkazové řádky --cli) určená k přesnému zarovnání a spojení zvukových částí s různým konstantním tempem do jediného souboru s jednotným BPM.",
+      "description_en": "Windows desktop and CLI audio tool for DJs that aligns and joins audio segments with different constant tempos into one seamless constant-BPM track. Features precision kick-band BPM detection with octave flip, artifact-free 64-bit SoXR VHQ varispeed resampling (no pitch-lock smearing), uniform anti-clipping protection, sharp cuts or micro-crossfades, post-export BPM verification, and lossless WAV/FLAC export.",
+      "description_cs": "Desktopový i CLI zvukový nástroj pro Windows určený pro DJs, který zarovná a spojí zvukové části s různým konstantním tempem do jedné plynulé skladby s jednotným BPM. Nabízí přesnou detekci BPM v pásmu kopáku s přepínáním oktáv, bezztrátový 64bitový SoXR VHQ varispeed bez artefaktů time-stretchingu, jednotnou ochranu proti clippingu, ostrý střih či mikro-crossfade, ověření BPM po exportu a bezztrátový export do WAV/FLAC.",
       "source_dir": "screenshots",
       "screenshots": [
         {
           "filename": "01_main_overview.png",
           "path": "assets/stepans_wave_tempo_joiner/01_main_overview.png",
-          "caption_en": "Main Overview",
-          "caption_cs": "Main Overview",
+          "caption_en": "Main Workspace & Segment Tempo Alignment",
+          "caption_cs": "Hlavní přehled a zarovnání tempa segmentů",
           "width": 1920,
           "height": 1080,
           "size_kb": 314
@@ -164,8 +164,8 @@
         {
           "filename": "02_bpm_detection_and_octave.png",
           "path": "assets/stepans_wave_tempo_joiner/02_bpm_detection_and_octave.png",
-          "caption_en": "BPM Detection and Octave",
-          "caption_cs": "BPM Detection and Octave",
+          "caption_en": "Precision Kick-Band BPM Detection & Octave Flip",
+          "caption_cs": "Přesná detekce BPM v pásmu kopáku a přepínání oktáv",
           "width": 1920,
           "height": 1080,
           "size_kb": 301
@@ -173,8 +173,8 @@
         {
           "filename": "03_varispeed_and_anti_clip.png",
           "path": "assets/stepans_wave_tempo_joiner/03_varispeed_and_anti_clip.png",
-          "caption_en": "Varispeed and Anti Clip",
-          "caption_cs": "Varispeed and Anti Clip",
+          "caption_en": "64-Bit SoXR VHQ Varispeed & Anti-Clipping",
+          "caption_cs": "64bitový SoXR VHQ varispeed a ochrana proti clippingu",
           "width": 1920,
           "height": 1080,
           "size_kb": 299
@@ -182,8 +182,8 @@
         {
           "filename": "04_wav_flac_export.png",
           "path": "assets/stepans_wave_tempo_joiner/04_wav_flac_export.png",
-          "caption_en": "WAV FLAC Export",
-          "caption_cs": "WAV FLAC Export",
+          "caption_en": "Lossless WAV & FLAC Export Options",
+          "caption_cs": "Možnosti bezztrátového exportu WAV a FLAC",
           "width": 1920,
           "height": 1080,
           "size_kb": 290
@@ -191,8 +191,8 @@
         {
           "filename": "05_export_and_verification.png",
           "path": "assets/stepans_wave_tempo_joiner/05_export_and_verification.png",
-          "caption_en": "Export and Verification",
-          "caption_cs": "Export and Verification",
+          "caption_en": "Post-Export BPM & Peak Verification Log",
+          "caption_cs": "Ověření výsledného BPM a špiček po exportu",
           "width": 1920,
           "height": 1080,
           "size_kb": 328
