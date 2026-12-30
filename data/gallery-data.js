@@ -1,10 +1,9 @@
 window.GALLERY_DATA = {
-  "generated_at": "2026-12-30T17:58:37+00:00",
-  "app_count": 3,
-  "screenshot_count": 13,
+  "generated_at": "2026-12-30T18:08:37+00:00",
+  "app_count": 4,
+  "screenshot_count": 17,
   "skipped_no_screenshots": [
-    "stepan_mdisk_backuper",
-    "StepanKotoucsWinMigrator"
+    "stepan_mdisk_backuper"
   ],
   "apps": [
     {
@@ -151,6 +150,52 @@ window.GALLERY_DATA = {
           "width": 1920,
           "height": 1080,
           "size_kb": 328
+        }
+      ]
+    },
+    {
+      "id": "stepankotoucswinmigrator",
+      "folder": "StepanKotoucsWinMigrator",
+      "title": "Win11 Migrator, Backup & Debloat v10",
+      "description_en": "Portable Windows 11 backup, migration, and optimization suite. Migrates Winget apps, AppData/Registry configs, Brave profiles, StartAllBack & Windows Look settings, scheduled tasks, reversible Gaming FPS & AI-Off tweaks, and includes Pre-Format & Post-Reboot verification.",
+      "description_cs": "Přenosný nástroj pro zálohu, migraci a optimalizaci Windows 11. Přenáší aplikace přes Winget, konfigurace AppData/registrů, profily Brave, vzhled Windows a StartAllBack, plánované úlohy, vratné herní FPS a AI-Off úpravy i kontroly před formátováním a po restartu.",
+      "source_dir": "screenshots",
+      "screenshots": [
+        {
+          "filename": "01_apps_and_winget.png",
+          "path": "assets/stepankotoucswinmigrator/01_apps_and_winget.png",
+          "caption_en": "One-Click App Migration & Winget",
+          "caption_cs": "Migrace aplikací na jedno kliknutí a Winget",
+          "width": 1920,
+          "height": 1080,
+          "size_kb": 415
+        },
+        {
+          "filename": "02_windows_look_and_startallback.png",
+          "path": "assets/stepankotoucswinmigrator/02_windows_look_and_startallback.png",
+          "caption_en": "Windows Look, StartAllBack & System Setup",
+          "caption_cs": "Vzhled Windows, StartAllBack a nastavení systému",
+          "width": 1920,
+          "height": 1080,
+          "size_kb": 564
+        },
+        {
+          "filename": "03_debloat_fps_and_updates.png",
+          "path": "assets/stepankotoucswinmigrator/03_debloat_fps_and_updates.png",
+          "caption_en": "Debloat, Reversible Gaming FPS & Updates",
+          "caption_cs": "Debloat, vratné herní FPS úpravy a aktualizace",
+          "width": 1920,
+          "height": 1080,
+          "size_kb": 613
+        },
+        {
+          "filename": "04_manual_backup_guide.png",
+          "path": "assets/stepankotoucswinmigrator/04_manual_backup_guide.png",
+          "caption_en": "Smart Manual Backup Guide & Web Discovery",
+          "caption_cs": "Chytrý průvodce ruční zálohou a vyhledáváním",
+          "width": 1920,
+          "height": 1080,
+          "size_kb": 545
         }
       ]
     }
